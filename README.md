@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm Simon Maree
 
-<!--
-**MarketingSimonMaree/MarketingSimonMaree** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welkom op mijn GitHub! Hier vind je marketing-tools en interne projecten gebruikt bij **Deurenspecialist Simon Maree**.
 
-Here are some ideas to get you started:
+🌐 Website: https://www.simonmaree.nl
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Wat je hier vindt
+- Marketing tooling & scripts
+- Data dashboards & analyses
+- AI & automation experiments
+- …en meer!
+
+📫 Volg / bekijk projecten ⬇️
